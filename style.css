@@ -1,0 +1,265 @@
+
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f8f5;
+    color: #263b32;
+    text-align: center;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #14532d;
+}
+
+nav h1 {
+    color: white;
+    margin: 0;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bbf7d0;
+}
+/* MAIN HEADING */
+
+h1 {
+    font-size: 42px;
+    color: #236b4a;
+    margin-top: 65px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #607067;
+}
+
+/* SECTION HEADING */
+h2 {
+    margin-top: 45px;
+    color: #236b4a;
+}
+
+/* SEARCH BOX */
+.search-box {
+    margin: 30px auto;
+}
+
+.search-box input {
+    width: 320px;
+    max-width: 90%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #cbd9cf;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #238653;
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 25px;
+    margin: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #238653;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #165c39;
+    transform: translateY(-2px);
+}
+
+/* SKILL CARDS */
+.skills {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 45px 25px;
+}
+
+.skill-card {
+    background-color: white;
+    width: 240px;
+    padding: 25px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
+}
+
+.skill-card h3 {
+    font-size: 22px;
+    color: #236b4a;
+}
+
+.skill-card p {
+    font-size: 15px;
+}
+
+/* BOTTOM SECTION */
+body > p:last-of-type {
+    margin: 40px 20px 15px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-top: 40px;
+    }
+
+    .skills {
+        gap: 15px;
+    }
+
+    .skill-card {
+        width: 90%;
+        max-width: 320px;
+    }
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 50px 60px;
+    background: linear-gradient(135deg, #e8f5e9, #ffffff);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #14532d;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    background: #14532d;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #14532d;
+    border: 2px solid #14532d;
+}
+
+.btn:hover {
+    background: #166534;
+    color: white;
+}
+
+.categories {
+    padding: 60px 40px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.categories h2 {
+    font-size: 35px;
+    color: #14532d;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background: #f0fdf4;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #dcfce7;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.category-card h3 {
+    color: #14532d;
+    font-size: 21px;
+}
+
+.category-card p {
+    color: #555;
+    line-height: 1.6;
+}
